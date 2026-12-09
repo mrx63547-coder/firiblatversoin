@@ -1,110 +1,110 @@
 {
- "generatedAt": "2026-12-09T03:43:03.187Z",
+ "generatedAt": "2026-12-09T20:46:44.642Z",
  "cloudflareRadar": {
   "ok": true,
   "period": "24h",
   "origins": [
    {
-    "code": "BR",
-    "name": "Brazil",
-    "value": 18.47
-   },
-   {
     "code": "US",
     "name": "United States",
-    "value": 12.62
+    "value": 24.29
    },
    {
-    "code": "SG",
-    "name": "Singapore",
-    "value": 5.87
+    "code": "BR",
+    "name": "Brazil",
+    "value": 9.51
    },
    {
-    "code": "IN",
-    "name": "India",
-    "value": 5.6
+    "code": "TW",
+    "name": "Taiwan",
+    "value": 7.83
+   },
+   {
+    "code": "HK",
+    "name": "Hong Kong",
+    "value": 4.98
    },
    {
     "code": "RU",
     "name": "Russian Federation",
-    "value": 4.75
+    "value": 4.27
    },
    {
-    "code": "CO",
-    "name": "Colombia",
-    "value": 3.35
+    "code": "GB",
+    "name": "United Kingdom",
+    "value": 3.89
    },
    {
-    "code": "UA",
-    "name": "Ukraine",
-    "value": 2.99
-   },
-   {
-    "code": "AR",
-    "name": "Argentina",
-    "value": 2.89
-   },
-   {
-    "code": "BD",
-    "name": "Bangladesh",
-    "value": 2.62
-   },
-   {
-    "code": "HK",
-    "name": "Hong Kong",
-    "value": 2.61
-   }
-  ],
-  "targets": [
-   {
-    "code": "US",
-    "name": "United States",
-    "value": 83.77
-   },
-   {
-    "code": "HK",
-    "name": "Hong Kong",
-    "value": 11.85
-   },
-   {
-    "code": "DE",
-    "name": "Germany",
-    "value": 1.95
-   },
-   {
-    "code": "KR",
-    "name": "Korea, South",
-    "value": 1.43
+    "code": "SG",
+    "name": "Singapore",
+    "value": 2.81
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 0.43
+    "value": 2.52
    },
    {
-    "code": "AE",
-    "name": "United Arab Emirates",
-    "value": 0.24
+    "code": "TH",
+    "name": "Thailand",
+    "value": 2.43
    },
    {
-    "code": "CN",
-    "name": "China",
+    "code": "UA",
+    "name": "Ukraine",
+    "value": 2.02
+   }
+  ],
+  "targets": [
+   {
+    "code": "HK",
+    "name": "Hong Kong",
+    "value": 79.64
+   },
+   {
+    "code": "US",
+    "name": "United States",
+    "value": 16.19
+   },
+   {
+    "code": "PH",
+    "name": "Philippines",
+    "value": 1.52
+   },
+   {
+    "code": "VN",
+    "name": "Vietnam",
+    "value": 0.66
+   },
+   {
+    "code": "BR",
+    "name": "Brazil",
+    "value": 0.62
+   },
+   {
+    "code": "CY",
+    "name": "Cyprus",
+    "value": 0.44
+   },
+   {
+    "code": "DE",
+    "name": "Germany",
+    "value": 0.42
+   },
+   {
+    "code": "IN",
+    "name": "India",
+    "value": 0.22
+   },
+   {
+    "code": "KR",
+    "name": "Korea, South",
     "value": 0.13
    },
    {
     "code": "CA",
     "name": "Canada",
-    "value": 0.11
-   },
-   {
-    "code": "BR",
-    "name": "Brazil",
-    "value": 0.03
-   },
-   {
-    "code": "PH",
-    "name": "Philippines",
-    "value": 0.02
+    "value": 0.08
    }
   ],
   "uzbekistan": {

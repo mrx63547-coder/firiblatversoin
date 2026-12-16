@@ -1,85 +1,34 @@
 {
- "generatedAt": "2026-12-16T17:07:12.347Z",
+ "generatedAt": "2026-12-16T23:59:37.172Z",
  "cloudflareRadar": {
   "ok": true,
   "period": "24h",
-  "origins": [
-   {
-    "code": "BR",
-    "name": "Brazil",
-    "value": 18.09
-   },
-   {
-    "code": "US",
-    "name": "United States",
-    "value": 16.92
-   },
-   {
-    "code": "RU",
-    "name": "Russian Federation",
-    "value": 9.79
-   },
-   {
-    "code": "AR",
-    "name": "Argentina",
-    "value": 4.41
-   },
-   {
-    "code": "TW",
-    "name": "Taiwan",
-    "value": 4.34
-   },
-   {
-    "code": "IN",
-    "name": "India",
-    "value": 3.01
-   },
-   {
-    "code": "GB",
-    "name": "United Kingdom",
-    "value": 2.74
-   },
-   {
-    "code": "CO",
-    "name": "Colombia",
-    "value": 2.45
-   },
-   {
-    "code": "HK",
-    "name": "Hong Kong",
-    "value": 2.42
-   },
-   {
-    "code": "CL",
-    "name": "Chile",
-    "value": 2.19
-   }
-  ],
+  "origins": [],
   "targets": [
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 67
+    "value": 69.72
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 25.71
+    "value": 23.11
    },
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 4.37
+    "value": 4.46
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 1.54
+    "value": 1.48
    },
    {
     "code": "TW",
     "name": "Taiwan",
-    "value": 0.94
+    "value": 0.8
    },
    {
     "code": "CA",
@@ -89,12 +38,7 @@
    {
     "code": "CN",
     "name": "China",
-    "value": 0.11
-   },
-   {
-    "code": "CY",
-    "name": "Cyprus",
-    "value": 0.06
+    "value": 0.12
    },
    {
     "code": "PH",
@@ -105,6 +49,11 @@
     "code": "ES",
     "name": "Spain",
     "value": 0.04
+   },
+   {
+    "code": "CY",
+    "name": "Cyprus",
+    "value": 0.03
    }
   ],
   "uzbekistan": {

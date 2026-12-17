@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T05:44:35.508Z",
+ "generatedAt": "2026-12-17T12:55:25.922Z",
  "cloudflareRadar": {
   "ok": true,
   "period": "24h",
@@ -7,104 +7,104 @@
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 16.94
+    "value": 23.04
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 15.58
+    "value": 12.74
    },
    {
     "code": "RU",
     "name": "Russian Federation",
-    "value": 9.9
-   },
-   {
-    "code": "TW",
-    "name": "Taiwan",
-    "value": 4.36
-   },
-   {
-    "code": "AR",
-    "name": "Argentina",
-    "value": 4.17
+    "value": 7.86
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 3.36
+    "value": 4.25
    },
    {
-    "code": "GB",
-    "name": "United Kingdom",
-    "value": 3
-   },
-   {
-    "code": "HK",
-    "name": "Hong Kong",
-    "value": 2.46
-   },
-   {
-    "code": "CO",
-    "name": "Colombia",
-    "value": 2.28
+    "code": "AR",
+    "name": "Argentina",
+    "value": 3.95
    },
    {
     "code": "FR",
     "name": "France",
-    "value": 2.21
+    "value": 3.22
+   },
+   {
+    "code": "CL",
+    "name": "Chile",
+    "value": 2.62
+   },
+   {
+    "code": "RO",
+    "name": "Romania",
+    "value": 2.57
+   },
+   {
+    "code": "ES",
+    "name": "Spain",
+    "value": 2.27
+   },
+   {
+    "code": "HK",
+    "name": "Hong Kong",
+    "value": 2.15
    }
   ],
   "targets": [
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 74.07
+    "value": 45.82
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 19.33
+    "value": 44.38
+   },
+   {
+    "code": "CY",
+    "name": "Cyprus",
+    "value": 3.71
    },
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 2.44
-   },
-   {
-    "code": "IN",
-    "name": "India",
-    "value": 1.82
+    "value": 3.32
    },
    {
     "code": "DE",
     "name": "Germany",
-    "value": 1.07
+    "value": 1.52
    },
    {
     "code": "TW",
     "name": "Taiwan",
-    "value": 0.98
+    "value": 0.6
+   },
+   {
+    "code": "IN",
+    "name": "India",
+    "value": 0.41
    },
    {
     "code": "CN",
     "name": "China",
-    "value": 0.13
-   },
-   {
-    "code": "ES",
-    "name": "Spain",
-    "value": 0.04
+    "value": 0.09
    },
    {
     "code": "PH",
     "name": "Philippines",
-    "value": 0.04
+    "value": 0.06
    },
    {
-    "code": "SA",
-    "name": "Saudi Arabia",
-    "value": 0.04
+    "code": "VN",
+    "name": "Vietnam",
+    "value": 0.03
    }
   ],
   "uzbekistan": {

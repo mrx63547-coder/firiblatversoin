@@ -1,49 +1,95 @@
 {
- "generatedAt": "2026-12-16T23:59:37.172Z",
+ "generatedAt": "2026-12-17T05:44:35.508Z",
  "cloudflareRadar": {
   "ok": true,
   "period": "24h",
-  "origins": [],
-  "targets": [
+  "origins": [
    {
-    "code": "HK",
-    "name": "Hong Kong",
-    "value": 69.72
+    "code": "BR",
+    "name": "Brazil",
+    "value": 16.94
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 23.11
+    "value": 15.58
    },
    {
-    "code": "BR",
-    "name": "Brazil",
-    "value": 4.46
-   },
-   {
-    "code": "IN",
-    "name": "India",
-    "value": 1.48
+    "code": "RU",
+    "name": "Russian Federation",
+    "value": 9.9
    },
    {
     "code": "TW",
     "name": "Taiwan",
-    "value": 0.8
+    "value": 4.36
    },
    {
-    "code": "CA",
-    "name": "Canada",
-    "value": 0.14
+    "code": "AR",
+    "name": "Argentina",
+    "value": 4.17
+   },
+   {
+    "code": "IN",
+    "name": "India",
+    "value": 3.36
+   },
+   {
+    "code": "GB",
+    "name": "United Kingdom",
+    "value": 3
+   },
+   {
+    "code": "HK",
+    "name": "Hong Kong",
+    "value": 2.46
+   },
+   {
+    "code": "CO",
+    "name": "Colombia",
+    "value": 2.28
+   },
+   {
+    "code": "FR",
+    "name": "France",
+    "value": 2.21
+   }
+  ],
+  "targets": [
+   {
+    "code": "HK",
+    "name": "Hong Kong",
+    "value": 74.07
+   },
+   {
+    "code": "US",
+    "name": "United States",
+    "value": 19.33
+   },
+   {
+    "code": "BR",
+    "name": "Brazil",
+    "value": 2.44
+   },
+   {
+    "code": "IN",
+    "name": "India",
+    "value": 1.82
+   },
+   {
+    "code": "DE",
+    "name": "Germany",
+    "value": 1.07
+   },
+   {
+    "code": "TW",
+    "name": "Taiwan",
+    "value": 0.98
    },
    {
     "code": "CN",
     "name": "China",
-    "value": 0.12
-   },
-   {
-    "code": "PH",
-    "name": "Philippines",
-    "value": 0.04
+    "value": 0.13
    },
    {
     "code": "ES",
@@ -51,9 +97,14 @@
     "value": 0.04
    },
    {
-    "code": "CY",
-    "name": "Cyprus",
-    "value": 0.03
+    "code": "PH",
+    "name": "Philippines",
+    "value": 0.04
+   },
+   {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "value": 0.04
    }
   ],
   "uzbekistan": {

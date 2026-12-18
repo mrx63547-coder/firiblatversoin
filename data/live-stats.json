@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T21:59:56.183Z",
+ "generatedAt": "2026-12-18T05:12:49.746Z",
  "cloudflareRadar": {
   "ok": true,
   "period": "24h",
@@ -7,89 +7,89 @@
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 24.41
+    "value": 27.4
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 14.62
+    "value": 13.39
    },
    {
     "code": "RU",
     "name": "Russian Federation",
-    "value": 9.72
+    "value": 10.62
    },
    {
     "code": "AR",
     "name": "Argentina",
-    "value": 5.19
+    "value": 5.5
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 3.64
+    "value": 3.66
    },
    {
     "code": "CL",
     "name": "Chile",
-    "value": 2.65
+    "value": 2.91
    },
    {
     "code": "CO",
     "name": "Colombia",
-    "value": 2.37
+    "value": 2.61
    },
    {
     "code": "FR",
     "name": "France",
-    "value": 2.35
-   },
-   {
-    "code": "ES",
-    "name": "Spain",
-    "value": 2.09
+    "value": 2.43
    },
    {
     "code": "BD",
     "name": "Bangladesh",
-    "value": 1.98
+    "value": 1.99
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "value": 1.81
    }
   ],
   "targets": [
    {
     "code": "US",
     "name": "United States",
-    "value": 51.19
+    "value": 55.85
    },
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 28.87
+    "value": 23.57
    },
    {
     "code": "DE",
     "name": "Germany",
-    "value": 12.94
-   },
-   {
-    "code": "CY",
-    "name": "Cyprus",
-    "value": 3.65
+    "value": 12.14
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 2.76
+    "value": 2.91
    },
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 0.33
+    "value": 2.9
+   },
+   {
+    "code": "CY",
+    "name": "Cyprus",
+    "value": 2.35
    },
    {
     "code": "ES",
     "name": "Spain",
-    "value": 0.07
+    "value": 0.08
    },
    {
     "code": "CN",
@@ -99,12 +99,12 @@
    {
     "code": "PH",
     "name": "Philippines",
-    "value": 0.06
+    "value": 0.05
    },
    {
-    "code": "VN",
-    "name": "Vietnam",
-    "value": 0.03
+    "code": "NG",
+    "name": "Nigeria",
+    "value": 0.04
    }
   ],
   "uzbekistan": {

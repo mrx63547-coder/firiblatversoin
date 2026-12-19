@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T05:01:34.991Z",
+ "generatedAt": "2026-12-19T11:56:21.953Z",
  "cloudflareRadar": {
   "ok": true,
   "period": "24h",
@@ -7,104 +7,104 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 20.92
+    "value": 19.24
    },
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 16.19
-   },
-   {
-    "code": "AR",
-    "name": "Argentina",
-    "value": 6.11
+    "value": 13.92
    },
    {
     "code": "RU",
     "name": "Russian Federation",
-    "value": 4.67
+    "value": 6.3
    },
    {
-    "code": "GB",
-    "name": "United Kingdom",
-    "value": 3.99
+    "code": "AR",
+    "name": "Argentina",
+    "value": 5.74
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 3.93
+    "value": 4.34
    },
    {
     "code": "FR",
     "name": "France",
-    "value": 3.89
+    "value": 4.29
    },
    {
-    "code": "TW",
-    "name": "Taiwan",
-    "value": 2.81
+    "code": "GB",
+    "name": "United Kingdom",
+    "value": 3.51
    },
    {
     "code": "SG",
     "name": "Singapore",
-    "value": 2.25
+    "value": 2.42
    },
    {
-    "code": "MX",
-    "name": "Mexico",
-    "value": 2.22
-   }
-  ],
-  "targets": [
-   {
-    "code": "US",
-    "name": "United States",
-    "value": 39.59
+    "code": "TW",
+    "name": "Taiwan",
+    "value": 2.37
    },
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 33.52
+    "value": 2.37
+   }
+  ],
+  "targets": [
+   {
+    "code": "HK",
+    "name": "Hong Kong",
+    "value": 36.53
+   },
+   {
+    "code": "US",
+    "name": "United States",
+    "value": 32.26
    },
    {
     "code": "CN",
     "name": "China",
-    "value": 18.67
+    "value": 25.06
    },
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 6.34
+    "value": 5.14
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 1.19
+    "value": 0.4
    },
    {
     "code": "PH",
     "name": "Philippines",
-    "value": 0.2
-   },
-   {
-    "code": "NG",
-    "name": "Nigeria",
-    "value": 0.13
+    "value": 0.17
    },
    {
     "code": "DE",
     "name": "Germany",
-    "value": 0.12
+    "value": 0.15
+   },
+   {
+    "code": "NG",
+    "name": "Nigeria",
+    "value": 0.11
    },
    {
     "code": "CA",
     "name": "Canada",
-    "value": 0.08
+    "value": 0.07
    },
    {
-    "code": "ES",
-    "name": "Spain",
-    "value": 0.05
+    "code": "VN",
+    "name": "Vietnam",
+    "value": 0.04
    }
   ],
   "uzbekistan": {

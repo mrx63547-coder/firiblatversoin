@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:00:25.959Z",
+ "generatedAt": "2026-12-22T00:28:16.700Z",
  "cloudflareRadar": {
   "ok": true,
   "period": "24h",
@@ -7,104 +7,104 @@
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 16.95
+    "value": 16.61
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 15.49
+    "value": 14.36
    },
    {
     "code": "RU",
     "name": "Russian Federation",
-    "value": 6.99
+    "value": 6.66
    },
    {
     "code": "FR",
     "name": "France",
-    "value": 5.38
+    "value": 5.17
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 4.44
+    "value": 4.25
    },
    {
     "code": "AR",
     "name": "Argentina",
-    "value": 3.73
-   },
-   {
-    "code": "CL",
-    "name": "Chile",
-    "value": 2.71
+    "value": 3.2
    },
    {
     "code": "TW",
     "name": "Taiwan",
-    "value": 2.42
+    "value": 2.49
    },
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 2.39
+    "value": 2.47
    },
    {
-    "code": "SG",
-    "name": "Singapore",
-    "value": 2.34
+    "code": "CL",
+    "name": "Chile",
+    "value": 2.46
+   },
+   {
+    "code": "GB",
+    "name": "United Kingdom",
+    "value": 2.29
    }
   ],
   "targets": [
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 59.98
+    "value": 55.73
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 33.09
-   },
-   {
-    "code": "DE",
-    "name": "Germany",
-    "value": 3.33
+    "value": 37.21
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 2.05
-   },
-   {
-    "code": "SG",
-    "name": "Singapore",
-    "value": 0.55
-   },
-   {
-    "code": "BR",
-    "name": "Brazil",
-    "value": 0.34
-   },
-   {
-    "code": "CA",
-    "name": "Canada",
-    "value": 0.32
-   },
-   {
-    "code": "CN",
-    "name": "China",
-    "value": 0.1
-   },
-   {
-    "code": "ES",
-    "name": "Spain",
-    "value": 0.09
+    "value": 1.98
    },
    {
     "code": "PH",
     "name": "Philippines",
-    "value": 0.05
+    "value": 1.75
+   },
+   {
+    "code": "DE",
+    "name": "Germany",
+    "value": 1.51
+   },
+   {
+    "code": "BR",
+    "name": "Brazil",
+    "value": 0.68
+   },
+   {
+    "code": "SG",
+    "name": "Singapore",
+    "value": 0.65
+   },
+   {
+    "code": "CA",
+    "name": "Canada",
+    "value": 0.16
+   },
+   {
+    "code": "ES",
+    "name": "Spain",
+    "value": 0.12
+   },
+   {
+    "code": "CN",
+    "name": "China",
+    "value": 0.12
    }
   ],
   "uzbekistan": {

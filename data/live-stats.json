@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T13:44:16.448Z",
+ "generatedAt": "2026-12-24T22:48:03.405Z",
  "cloudflareRadar": {
   "ok": true,
   "period": "24h",
@@ -7,94 +7,84 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 16.62
+    "value": 14.89
    },
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 12.47
-   },
-   {
-    "code": "IN",
-    "name": "India",
-    "value": 5.43
+    "value": 11.9
    },
    {
     "code": "TW",
     "name": "Taiwan",
-    "value": 4.09
-   },
-   {
-    "code": "SE",
-    "name": "Sweden",
-    "value": 4.04
-   },
-   {
-    "code": "FR",
-    "name": "France",
-    "value": 4.01
+    "value": 4.96
    },
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 3.69
+    "value": 4.89
    },
    {
-    "code": "GB",
-    "name": "United Kingdom",
-    "value": 3.25
+    "code": "SE",
+    "name": "Sweden",
+    "value": 4.77
+   },
+   {
+    "code": "FR",
+    "name": "France",
+    "value": 4.27
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "value": 3.84
    },
    {
     "code": "AR",
     "name": "Argentina",
-    "value": 3.05
+    "value": 3.77
+   },
+   {
+    "code": "IN",
+    "name": "India",
+    "value": 3.55
    },
    {
     "code": "SG",
     "name": "Singapore",
-    "value": 2.88
+    "value": 3.42
    }
   ],
   "targets": [
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 49.47
+    "value": 66.55
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 27.54
-   },
-   {
-    "code": "KR",
-    "name": "Korea, South",
-    "value": 16.43
-   },
-   {
-    "code": "FI",
-    "name": "Finland",
-    "value": 4.24
-   },
-   {
-    "code": "PH",
-    "name": "Philippines",
-    "value": 1.13
+    "value": 31.49
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 0.57
+    "value": 0.84
    },
    {
-    "code": "CA",
-    "name": "Canada",
-    "value": 0.36
+    "code": "FI",
+    "name": "Finland",
+    "value": 0.63
+   },
+   {
+    "code": "PH",
+    "name": "Philippines",
+    "value": 0.22
    },
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 0.14
+    "value": 0.17
    },
    {
     "code": "CN",
@@ -102,9 +92,19 @@
     "value": 0.06
    },
    {
-    "code": "NG",
-    "name": "Nigeria",
-    "value": 0.03
+    "code": "MV",
+    "name": "Maldives",
+    "value": 0.01
+   },
+   {
+    "code": "KR",
+    "name": "Korea, South",
+    "value": 0.01
+   },
+   {
+    "code": "TW",
+    "name": "Taiwan",
+    "value": 0
    }
   ],
   "uzbekistan": {

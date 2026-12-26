@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:48:45.870Z",
+ "generatedAt": "2026-12-26T05:45:24.325Z",
  "cloudflareRadar": {
   "ok": true,
   "period": "24h",
@@ -7,94 +7,94 @@
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 20.86
+    "value": 21.31
    },
    {
     "code": "SE",
     "name": "Sweden",
-    "value": 15.46
+    "value": 15.68
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 10.82
+    "value": 11.05
    },
    {
     "code": "AR",
     "name": "Argentina",
-    "value": 6.14
+    "value": 6.15
    },
    {
     "code": "CL",
     "name": "Chile",
-    "value": 3.25
+    "value": 3.16
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 2.9
-   },
-   {
-    "code": "FR",
-    "name": "France",
-    "value": 2.79
+    "value": 2.92
    },
    {
     "code": "CO",
     "name": "Colombia",
-    "value": 2.68
+    "value": 2.58
    },
    {
-    "code": "HK",
-    "name": "Hong Kong",
-    "value": 2.63
+    "code": "FR",
+    "name": "France",
+    "value": 2.55
    },
    {
     "code": "TH",
     "name": "Thailand",
-    "value": 2.6
+    "value": 2.47
+   },
+   {
+    "code": "HK",
+    "name": "Hong Kong",
+    "value": 2.37
    }
   ],
   "targets": [
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 80.07
+    "value": 72.54
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 18.43
+    "value": 25.2
    },
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 1.07
+    "value": 1.61
    },
    {
     "code": "KH",
     "name": "Cambodia",
-    "value": 0.27
+    "value": 0.36
    },
    {
     "code": "TW",
     "name": "Taiwan",
-    "value": 0.08
-   },
-   {
-    "code": "CN",
-    "name": "China",
-    "value": 0.03
-   },
-   {
-    "code": "CA",
-    "name": "Canada",
-    "value": 0.02
+    "value": 0.11
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 0.01
+    "value": 0.1
+   },
+   {
+    "code": "CN",
+    "name": "China",
+    "value": 0.04
+   },
+   {
+    "code": "CA",
+    "name": "Canada",
+    "value": 0.03
    },
    {
     "code": "BG",

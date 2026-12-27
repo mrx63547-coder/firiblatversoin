@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T05:36:47.998Z",
+ "generatedAt": "2026-12-27T13:05:28.817Z",
  "cloudflareRadar": {
   "ok": true,
   "period": "24h",
@@ -7,94 +7,94 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 16.73
+    "value": 16.82
    },
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 11.52
+    "value": 11.61
    },
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 5.42
+    "value": 5.32
    },
    {
     "code": "TW",
     "name": "Taiwan",
-    "value": 5.1
+    "value": 5.08
    },
    {
     "code": "SE",
     "name": "Sweden",
-    "value": 3.97
+    "value": 4.19
    },
    {
     "code": "FR",
     "name": "France",
-    "value": 3.6
+    "value": 4.15
    },
    {
     "code": "SG",
     "name": "Singapore",
-    "value": 3.53
+    "value": 3.64
    },
    {
     "code": "GB",
     "name": "United Kingdom",
-    "value": 3.43
-   },
-   {
-    "code": "TH",
-    "name": "Thailand",
-    "value": 3.2
+    "value": 3.05
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 3.16
+    "value": 3.02
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "value": 3.01
    }
   ],
   "targets": [
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 36.99
+    "value": 45.77
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 34.85
+    "value": 31.71
    },
    {
     "code": "TW",
     "name": "Taiwan",
-    "value": 15.21
-   },
-   {
-    "code": "CN",
-    "name": "China",
-    "value": 4.77
+    "value": 13.9
    },
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 4.06
+    "value": 3.03
+   },
+   {
+    "code": "CN",
+    "name": "China",
+    "value": 2.78
    },
    {
     "code": "NG",
     "name": "Nigeria",
-    "value": 1.91
+    "value": 1.39
    },
    {
     "code": "PH",
     "name": "Philippines",
-    "value": 1.4
+    "value": 0.81
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 0.77
+    "value": 0.59
    },
    {
     "code": "DE",

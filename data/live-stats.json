@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T23:30:26.021Z",
+ "generatedAt": "2026-12-30T06:10:18.481Z",
  "cloudflareRadar": {
   "ok": true,
   "period": "24h",
@@ -7,12 +7,12 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 14.16
+    "value": 14.53
    },
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 12.83
+    "value": 13.29
    },
    {
     "code": "FR",
@@ -22,84 +22,84 @@
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 5.99
+    "value": 5.59
    },
    {
     "code": "TW",
     "name": "Taiwan",
-    "value": 4.38
+    "value": 5.46
    },
    {
     "code": "SG",
     "name": "Singapore",
-    "value": 3.76
-   },
-   {
-    "code": "AR",
-    "name": "Argentina",
-    "value": 3.63
-   },
-   {
-    "code": "IN",
-    "name": "India",
-    "value": 3
+    "value": 3.67
    },
    {
     "code": "SE",
     "name": "Sweden",
-    "value": 2.64
+    "value": 3.54
    },
    {
-    "code": "BD",
-    "name": "Bangladesh",
-    "value": 2.63
+    "code": "AR",
+    "name": "Argentina",
+    "value": 3.46
+   },
+   {
+    "code": "IN",
+    "name": "India",
+    "value": 3.04
+   },
+   {
+    "code": "CL",
+    "name": "Chile",
+    "value": 2.43
    }
   ],
   "targets": [
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 67.51
+    "value": 73.09
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 26.97
+    "value": 21.75
    },
    {
     "code": "TW",
     "name": "Taiwan",
-    "value": 3.82
+    "value": 3.22
    },
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 0.65
+    "value": 1.15
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 0.63
-   },
-   {
-    "code": "DE",
-    "name": "Germany",
-    "value": 0.17
+    "value": 0.48
    },
    {
     "code": "CN",
     "name": "China",
-    "value": 0.14
+    "value": 0.24
    },
    {
     "code": "AE",
     "name": "United Arab Emirates",
-    "value": 0.05
+    "value": 0.04
    },
    {
-    "code": "ID",
-    "name": "Indonesia",
-    "value": 0.04
+    "code": "CY",
+    "name": "Cyprus",
+    "value": 0.01
+   },
+   {
+    "code": "GB",
+    "name": "United Kingdom",
+    "value": 0.01
    },
    {
     "code": "CA",

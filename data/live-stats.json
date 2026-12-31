@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:33:53.945Z",
+ "generatedAt": "2026-12-31T06:09:23.582Z",
  "cloudflareRadar": {
   "ok": true,
   "period": "24h",
@@ -7,94 +7,89 @@
    {
     "code": "BR",
     "name": "Brazil",
-    "value": 14.89
+    "value": 17.66
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 14.49
+    "value": 13.18
    },
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 5.79
+    "value": 5.76
    },
    {
     "code": "FR",
     "name": "France",
-    "value": 5.62
+    "value": 5.16
    },
    {
     "code": "TW",
     "name": "Taiwan",
-    "value": 5.12
+    "value": 5.08
    },
    {
     "code": "SE",
     "name": "Sweden",
-    "value": 4.31
+    "value": 4.13
    },
    {
     "code": "SG",
     "name": "Singapore",
-    "value": 4.17
+    "value": 3.95
    },
    {
     "code": "TH",
     "name": "Thailand",
-    "value": 3.38
+    "value": 3.58
+   },
+   {
+    "code": "GB",
+    "name": "United Kingdom",
+    "value": 3.21
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 3.26
-   },
-   {
-    "code": "AR",
-    "name": "Argentina",
-    "value": 2.75
+    "value": 2.88
    }
   ],
   "targets": [
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 67.51
+    "value": 49.1
    },
    {
     "code": "US",
     "name": "United States",
-    "value": 25.55
+    "value": 45.6
    },
    {
     "code": "TW",
     "name": "Taiwan",
-    "value": 4.69
-   },
-   {
-    "code": "BR",
-    "name": "Brazil",
-    "value": 1.12
-   },
-   {
-    "code": "PH",
-    "name": "Philippines",
-    "value": 0.44
+    "value": 4.37
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 0.4
+    "value": 0.51
    },
    {
-    "code": "CN",
-    "name": "China",
-    "value": 0.18
+    "code": "BR",
+    "name": "Brazil",
+    "value": 0.28
    },
    {
     "code": "DE",
     "name": "Germany",
-    "value": 0.07
+    "value": 0.09
+   },
+   {
+    "code": "CN",
+    "name": "China",
+    "value": 0.03
    },
    {
     "code": "KH",
@@ -102,9 +97,14 @@
     "value": 0.02
    },
    {
-    "code": "GB",
-    "name": "United Kingdom",
-    "value": 0.01
+    "code": "JP",
+    "name": "Japan",
+    "value": 0
+   },
+   {
+    "code": "FI",
+    "name": "Finland",
+    "value": 0
    }
   ],
   "uzbekistan": {
